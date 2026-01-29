@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puyo Versus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Varela+Round&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div id="start-screen" class="start-screen">
+            <div class="content">
+                <h1>PUYO PUZZLE VS</h1>
+                <p>Select Game Mode</p>
+                <div class="mode-buttons">
+                    <button id="solo-btn" class="mode-btn">SOLO MODE</button>
+                    <button id="versus-btn" class="mode-btn">VERSUS MODE</button>
+                </div>
+            </div>
+        </div>
+
+        <header>
+            <h1>PUYO PUZZLE VS</h1>
+        </header>
+        
+        <div class="game-container">
+            <!-- Player 2 (Left side - WASD) -->
+            <div class="player-area" id="p2-area">
+                <div class="player-info">
+                    <h2>PLAYER 2</h2>
+                    <div class="controls-hint">WASD to Move/Rotate</div>
+                </div>
+                
+                <div class="game-layout">
+                    <div class="sidebar left">
+                        <div class="panel score-panel">
+                            <h3>SCORE</h3>
+                            <div id="p2-score">0</div>
+                        </div>
+                        <div class="panel garbage-panel">
+                            <h3>NUISANCE</h3>
+                            <div id="p2-garbage">0</div>
+                        </div>
+                    </div>
+
+                    <div class="board-wrapper">
+                        <div id="p2-board" class="game-board"></div>
+                        <div id="p2-message" class="message-overlay hidden">
+                            <h2 class="message-text">LOSE</h2>
+                        </div>
+                    </div>
+
+                    <div class="sidebar right">
+                        <div class="panel next-panel">
+                            <h3>NEXT</h3>
+                            <div id="p2-next" class="next-preview"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VS Divider -->
+            <div class="vs-divider">
+                <span>VS</span>
+            </div>
+
+            <!-- Player 1 (Right side - Arrows) -->
+            <div class="player-area" id="p1-area">
+                <div class="player-info">
+                    <h2>PLAYER 1</h2>
+                    <div class="controls-hint">ARROWS to Move/Rotate</div>
+                </div>
+
+                <div class="game-layout">
+                    <div class="sidebar left">
+                        <div class="panel next-panel">
+                            <h3>NEXT</h3>
+                            <div id="p1-next" class="next-preview"></div>
+                        </div>
+                    </div>
+
+                    <div class="board-wrapper">
+                        <div id="p1-board" class="game-board"></div>
+                        <div id="p1-message" class="message-overlay hidden">
+                            <h2 class="message-text">LOSE</h2>
+                        </div>
+                    </div>
+
+                    <div class="sidebar right">
+                        <div class="panel score-panel">
+                            <h3>SCORE</h3>
+                            <div id="p1-score">0</div>
+                        </div>
+                        <div class="panel garbage-panel">
+                            <h3>NUISANCE</h3>
+                            <div id="p1-garbage">0</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-buttons">
+            <button id="global-restart-btn">START NEW MATCH</button>
+            <button id="back-to-title-btn" class="secondary-btn">BACK TO TITLE</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
